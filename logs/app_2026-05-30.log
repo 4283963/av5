@@ -1,0 +1,1096 @@
+2026-05-30 10:14:48.887 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 10:14:48.888 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 10:14:48.888 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 10:14:49.910 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 10:14:49.910 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 10:14:49.910 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 10:14:51.012 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 10:14:51.012 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 10:14:51.012 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 10:14:51.832 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 10:14:52.202 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 10:14:52.597 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 10:14:52.597 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 10:14:52.597 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 10:44:31.217 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 10:44:31.218 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 10:44:31.218 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 10:44:31.221 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 10:44:31.221 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 10:44:31.224 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 10:44:31.227 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 10:44:31.234 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530104431280D8871
+2026-05-30 10:44:31.237 | INFO     | app.channels.alipay:create_payment:127 | Creating Alipay payment for order: PAY20260530104431280D8871
+2026-05-30 10:44:31.240 | ERROR    | app.services.payment_service:create_payment:86 | Create payment failed for order PAY20260530104431280D8871: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780109071', 'https://qr.alipay.com/bax01780109071', 'https://qr.alipay.com/bax01780109071', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-30 10:44:31.243 | ERROR    | app.middleware:dispatch:56 | [unknown] Request failed with error: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780109071', 'https://qr.alipay.com/bax01780109071', 'https://qr.alipay.com/bax01780109071', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a) in 19.28ms
+2026-05-30 10:44:31.247 | ERROR    | app.middleware:dispatch:86 | [REQ17801090712250D7AA96A7A90] Unexpected exception: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780109071', 'https://qr.alipay.com/bax01780109071', 'https://qr.alipay.com/bax01780109071', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a)
+2026-05-30 10:44:31.257 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 10:44:31.546 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 10:44:31.546 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 10:44:31.546 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 10:44:31.547 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 10:44:31.547 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 10:44:31.548 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 10:44:31.550 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.80ms
+2026-05-30 10:44:31.552 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 10:44:31.774 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 10:44:31.774 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 10:44:31.775 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 10:44:31.776 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 10:44:31.777 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 10:44:31.779 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 10:44:31.781 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 2.21ms
+2026-05-30 10:44:31.784 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 10:44:31.945 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 10:44:31.951 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530104431E95C51DB
+2026-05-30 10:44:31.954 | INFO     | app.channels.alipay:create_payment:127 | Creating Alipay payment for order: PAY20260530104431E95C51DB
+2026-05-30 10:44:31.959 | ERROR    | app.services.payment_service:create_payment:86 | Create payment failed for order PAY20260530104431E95C51DB: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780109071', 'https://qr.alipay.com/bax01780109071', 'https://qr.alipay.com/bax01780109071', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-30 10:44:32.070 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 10:44:32.083 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301044327D7C6FE0
+2026-05-30 10:44:32.085 | INFO     | app.channels.wechat:create_payment:134 | Creating WeChat payment for order: PAY202605301044327D7C6FE0
+2026-05-30 10:44:32.121 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 10:44:32.122 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 10:44:32.122 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 10:44:32.123 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 10:44:32.123 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 10:44:32.125 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from unknown
+2026-05-30 10:44:32.127 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 1.39ms
+2026-05-30 10:44:32.131 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:11:05.592 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:11:05.606 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:11:05.606 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:11:05.611 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:11:05.612 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:11:05.626 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 11:11:05.653 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 11:11:05.707 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530111105E4277EA3
+2026-05-30 11:11:05.735 | INFO     | app.channels.alipay:create_payment:127 | Creating Alipay payment for order: PAY20260530111105E4277EA3
+2026-05-30 11:11:05.750 | ERROR    | app.services.payment_service:create_payment:86 | Create payment failed for order PAY20260530111105E4277EA3: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780110665', 'https://qr.alipay.com/bax01780110665', 'https://qr.alipay.com/bax01780110665', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-30 11:11:05.753 | ERROR    | app.middleware:dispatch:56 | [unknown] Request failed with error: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780110665', 'https://qr.alipay.com/bax01780110665', 'https://qr.alipay.com/bax01780110665', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a) in 126.53ms
+2026-05-30 11:11:05.756 | ERROR    | app.middleware:dispatch:86 | [REQ1780110665632643C710FAFC9] Unexpected exception: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780110665', 'https://qr.alipay.com/bax01780110665', 'https://qr.alipay.com/bax01780110665', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a)
+2026-05-30 11:11:05.766 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:11:05.768 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:11:06.194 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:11:06.195 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:11:06.195 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:11:06.199 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:11:06.199 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:11:06.206 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 11:11:06.212 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 6.49ms
+2026-05-30 11:11:06.237 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:11:06.238 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:11:06.357 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:11:06.357 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:11:06.358 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:11:06.375 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:11:06.376 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:11:06.384 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 11:11:06.436 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 52.29ms
+2026-05-30 11:11:06.654 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:11:06.671 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:11:06.717 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 11:11:06.792 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530111106388E6DC2
+2026-05-30 11:11:06.824 | INFO     | app.channels.alipay:create_payment:127 | Creating Alipay payment for order: PAY20260530111106388E6DC2
+2026-05-30 11:11:06.866 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 11:11:06.914 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530111106906F086B
+2026-05-30 11:11:06.926 | INFO     | app.channels.wechat:create_payment:134 | Creating WeChat payment for order: PAY20260530111106906F086B
+2026-05-30 11:11:07.029 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:11:07.029 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:11:07.029 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:11:07.034 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:11:07.035 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:11:07.037 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from unknown
+2026-05-30 11:11:07.041 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 3.69ms
+2026-05-30 11:11:07.046 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:11:07.047 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:13:21.191 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:13:21.192 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:13:21.192 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:13:21.193 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:13:21.193 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:13:21.196 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 11:13:21.199 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 11:13:21.203 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY2026053011132131A00C32
+2026-05-30 11:13:21.206 | INFO     | app.channels.alipay:create_payment:130 | Creating Alipay payment for order: PAY2026053011132131A00C32
+2026-05-30 11:13:21.209 | ERROR    | app.services.payment_service:create_payment:86 | Create payment failed for order PAY2026053011132131A00C32: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 8)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-30 11:13:21.210 | ERROR    | app.middleware:dispatch:56 | [unknown] Request failed with error: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 8)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a) in 13.67ms
+2026-05-30 11:13:21.210 | ERROR    | app.middleware:dispatch:86 | [REQ178011080119631E741D97112] Unexpected exception: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 8)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a)
+2026-05-30 11:13:21.216 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:13:21.217 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:13:21.358 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:13:21.359 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:13:21.359 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:13:21.361 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:13:21.361 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:13:21.362 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 11:13:21.365 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 2.76ms
+2026-05-30 11:13:21.368 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:13:21.368 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:13:21.393 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:13:21.394 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:13:21.394 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:13:21.395 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:13:21.395 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:13:21.397 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 11:13:21.399 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.93ms
+2026-05-30 11:13:21.401 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:13:21.402 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:13:21.404 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 11:13:21.409 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530111321110FAB2C
+2026-05-30 11:13:21.411 | INFO     | app.channels.alipay:create_payment:130 | Creating Alipay payment for order: PAY20260530111321110FAB2C
+2026-05-30 11:13:21.413 | ERROR    | app.services.payment_service:create_payment:86 | Create payment failed for order PAY20260530111321110FAB2C: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 8)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-30 11:13:21.637 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 11:13:21.641 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530111321285DC360
+2026-05-30 11:13:21.643 | INFO     | app.channels.wechat:create_payment:136 | Creating WeChat payment for order: PAY20260530111321285DC360
+2026-05-30 11:13:21.668 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:13:21.668 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:13:21.668 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:13:21.669 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:13:21.670 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:13:21.671 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from unknown
+2026-05-30 11:13:21.673 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 1.82ms
+2026-05-30 11:13:21.675 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:13:21.676 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:18:52.995 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:18:52.997 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:18:52.997 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:18:53.014 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:18:53.015 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:18:53.027 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 11:18:53.033 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 11:18:53.041 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530111853823DEBF2
+2026-05-30 11:18:53.082 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY20260530111853823DEBF2
+2026-05-30 11:18:53.114 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 87.18ms
+2026-05-30 11:18:53.135 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:18:53.138 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:18:53.350 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:18:53.351 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:18:53.351 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:18:53.356 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:18:53.357 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:18:53.380 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 11:18:53.404 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 23.41ms
+2026-05-30 11:18:53.417 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:18:53.421 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:18:53.537 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:18:53.537 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:18:53.537 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:18:53.539 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:18:53.540 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:18:53.557 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 11:18:53.572 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 15.23ms
+2026-05-30 11:18:53.602 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:18:53.604 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:18:53.618 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 11:18:53.663 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301118539CDCECAA
+2026-05-30 11:18:53.685 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY202605301118539CDCECAA
+2026-05-30 11:18:53.709 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 11:18:53.741 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530111853C924473F
+2026-05-30 11:18:53.757 | INFO     | app.channels.wechat:create_payment:135 | Creating WeChat payment for order: PAY20260530111853C924473F
+2026-05-30 11:18:53.855 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:18:53.855 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:18:53.856 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:18:53.860 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:18:53.861 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:18:53.868 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from unknown
+2026-05-30 11:18:53.871 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 3.71ms
+2026-05-30 11:18:53.879 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:18:53.882 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:20:11.254 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:20:11.254 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:20:11.254 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:20:11.257 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:20:11.258 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:20:11.264 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 11:20:11.269 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 11:20:11.280 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301120113B54B2C3
+2026-05-30 11:20:11.283 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY202605301120113B54B2C3
+2026-05-30 11:20:11.290 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 25.48ms
+2026-05-30 11:20:11.295 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:20:11.297 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:20:11.338 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:20:11.338 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:20:11.338 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:20:11.341 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:20:11.341 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:20:11.346 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 11:20:11.349 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 3.19ms
+2026-05-30 11:20:11.354 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:20:11.355 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:20:11.385 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:20:11.385 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:20:11.386 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:20:11.388 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:20:11.389 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:20:11.390 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 11:20:11.392 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 2.36ms
+2026-05-30 11:20:11.396 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:20:11.397 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 11:20:11.401 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 11:20:11.406 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530112011BD467794
+2026-05-30 11:20:11.410 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY20260530112011BD467794
+2026-05-30 11:20:11.419 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 11:20:11.427 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530112011EAC14D0E
+2026-05-30 11:20:11.431 | INFO     | app.channels.wechat:create_payment:135 | Creating WeChat payment for order: PAY20260530112011EAC14D0E
+2026-05-30 11:20:11.463 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 11:20:11.463 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 11:20:11.464 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 11:20:11.465 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 11:20:11.466 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 11:20:11.469 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from unknown
+2026-05-30 11:20:11.470 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 0.89ms
+2026-05-30 11:20:11.472 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 11:20:11.473 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 12:28:00.743 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 12:28:00.744 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 12:28:00.744 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 12:28:00.750 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 12:28:00.750 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 12:28:00.753 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 12:28:00.756 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 12:28:00.760 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301228008F5E48E1
+2026-05-30 12:28:00.765 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY202605301228008F5E48E1
+2026-05-30 12:28:00.767 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 14.60ms
+2026-05-30 12:28:00.770 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 12:28:00.772 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 12:28:00.800 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 12:28:00.800 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 12:28:00.800 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 12:28:00.803 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 12:28:00.803 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 12:28:00.806 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 12:28:00.808 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.55ms
+2026-05-30 12:28:00.809 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 12:28:00.810 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 12:28:00.833 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 12:28:00.833 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 12:28:00.833 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 12:28:00.834 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 12:28:00.834 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 12:28:00.836 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from unknown
+2026-05-30 12:28:00.838 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.92ms
+2026-05-30 12:28:00.841 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 12:28:00.841 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 12:28:00.843 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 12:28:00.848 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY2026053012280065CEB0BF
+2026-05-30 12:28:00.850 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY2026053012280065CEB0BF
+2026-05-30 12:28:00.856 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 12:28:00.859 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301228001D05478F
+2026-05-30 12:28:00.861 | INFO     | app.channels.wechat:create_payment:135 | Creating WeChat payment for order: PAY202605301228001D05478F
+2026-05-30 12:28:00.891 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 12:28:00.891 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 12:28:00.892 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 12:28:00.893 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 12:28:00.893 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 12:28:00.894 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from unknown
+2026-05-30 12:28:00.895 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 0.78ms
+2026-05-30 12:28:00.899 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 12:28:00.900 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 13:09:04.610 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 13:09:04.611 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 13:09:04.611 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 13:09:04.613 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 13:09:04.613 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 13:09:04.617 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 13:09:04.618 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 13:09:04.624 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530130904F2BDC8FC
+2026-05-30 13:09:04.625 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY20260530130904F2BDC8FC
+2026-05-30 13:09:04.630 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 12.96ms
+2026-05-30 13:09:04.634 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 13:09:04.634 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 13:09:04.662 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 13:09:04.662 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 13:09:04.662 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 13:09:04.666 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 13:09:04.666 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 13:09:04.667 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 13:09:04.670 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 2.29ms
+2026-05-30 13:09:04.673 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 13:09:04.674 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 13:09:04.696 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 13:09:04.697 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 13:09:04.697 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 13:09:04.699 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 13:09:04.699 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 13:09:04.700 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 13:09:04.701 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.25ms
+2026-05-30 13:09:04.703 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 13:09:04.703 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 13:09:04.707 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 13:09:04.710 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301309045DA11C05
+2026-05-30 13:09:04.712 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY202605301309045DA11C05
+2026-05-30 13:09:04.718 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 13:09:04.724 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530130904776DBB1D
+2026-05-30 13:09:04.726 | INFO     | app.channels.wechat:create_payment:135 | Creating WeChat payment for order: PAY20260530130904776DBB1D
+2026-05-30 13:09:04.754 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 13:09:04.754 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 13:09:04.754 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 13:09:04.757 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 13:09:04.757 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 13:09:04.758 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from testclient
+2026-05-30 13:09:04.760 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 1.22ms
+2026-05-30 13:09:04.762 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 13:09:04.762 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 13:09:52.379 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 13:09:52.380 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 13:09:52.380 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 13:09:52.384 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 13:09:52.385 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 13:09:52.390 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 13:09:52.392 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 13:09:52.402 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301309524C382ABF
+2026-05-30 13:09:52.404 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY202605301309524C382ABF
+2026-05-30 13:09:52.408 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 18.82ms
+2026-05-30 13:09:52.413 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 13:09:52.413 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 13:09:52.445 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 13:09:52.445 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 13:09:52.445 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 13:09:52.448 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 13:09:52.448 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 13:09:52.451 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 13:09:52.454 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 3.36ms
+2026-05-30 13:09:52.459 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 13:09:52.460 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 13:09:52.485 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 13:09:52.485 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 13:09:52.485 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 13:09:52.486 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 13:09:52.487 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 13:09:52.488 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 13:09:52.489 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.24ms
+2026-05-30 13:09:52.492 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 13:09:52.492 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 13:09:52.495 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 13:09:52.498 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530130952BD56912E
+2026-05-30 13:09:52.502 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY20260530130952BD56912E
+2026-05-30 13:09:52.510 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 13:09:52.517 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530130952689F381F
+2026-05-30 13:09:52.523 | INFO     | app.channels.wechat:create_payment:135 | Creating WeChat payment for order: PAY20260530130952689F381F
+2026-05-30 13:09:52.556 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 13:09:52.556 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 13:09:52.556 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 13:09:52.559 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 13:09:52.559 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 13:09:52.562 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from testclient
+2026-05-30 13:09:52.563 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 1.03ms
+2026-05-30 13:09:52.565 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 13:09:52.565 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 14:33:59.691 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 14:33:59.693 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 14:33:59.693 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 14:33:59.696 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 14:33:59.696 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 14:33:59.699 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 14:33:59.701 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 14:33:59.706 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530143359FD5EFFCE
+2026-05-30 14:33:59.708 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY20260530143359FD5EFFCE
+2026-05-30 14:33:59.713 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 14.01ms
+2026-05-30 14:33:59.715 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 14:33:59.716 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 14:33:59.780 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 14:33:59.780 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 14:33:59.780 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 14:33:59.782 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 14:33:59.782 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 14:33:59.784 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 14:33:59.786 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 2.11ms
+2026-05-30 14:33:59.789 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 14:33:59.790 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 14:33:59.812 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 14:33:59.812 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 14:33:59.813 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 14:33:59.814 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 14:33:59.814 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 14:33:59.815 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 14:33:59.818 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 2.84ms
+2026-05-30 14:33:59.820 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 14:33:59.820 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 14:33:59.823 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 14:33:59.828 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530143359EA656A09
+2026-05-30 14:33:59.830 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY20260530143359EA656A09
+2026-05-30 14:33:59.836 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 14:33:59.839 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY2026053014335959FFCD08
+2026-05-30 14:33:59.842 | INFO     | app.channels.wechat:create_payment:135 | Creating WeChat payment for order: PAY2026053014335959FFCD08
+2026-05-30 14:33:59.870 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 14:33:59.870 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 14:33:59.870 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 14:33:59.872 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 14:33:59.872 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 14:33:59.873 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from testclient
+2026-05-30 14:33:59.874 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 0.87ms
+2026-05-30 14:33:59.877 | INFO     | app.main:lifespan:67 | Shutting down Payment Gateway...
+2026-05-30 14:33:59.877 | INFO     | app.main:lifespan:79 | Payment Gateway shutdown complete
+2026-05-30 15:30:44.509 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:30:44.510 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:30:44.510 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:30:44.511 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:30:44.512 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:30:44.513 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:30:44.513 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37755s
+2026-05-30 15:30:44.517 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:30:44.518 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 15:30:44.526 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301530446001FB13
+2026-05-30 15:30:44.529 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY202605301530446001FB13
+2026-05-30 15:30:44.535 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 17.87ms
+2026-05-30 15:30:44.538 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:30:44.538 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:30:44.540 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:30:44.586 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:30:44.586 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:30:44.586 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:30:44.588 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:30:44.588 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:30:44.588 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:30:44.590 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37755s
+2026-05-30 15:30:44.593 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:30:44.595 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 2.91ms
+2026-05-30 15:30:44.603 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:30:44.603 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:30:44.604 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:30:44.635 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:30:44.635 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:30:44.636 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:30:44.637 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:30:44.638 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:30:44.638 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:30:44.638 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37755s
+2026-05-30 15:30:44.641 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:30:44.642 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.24ms
+2026-05-30 15:30:44.644 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:30:44.644 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:30:44.644 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:30:44.646 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 15:30:44.651 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY2026053015304412E90AFC
+2026-05-30 15:30:44.653 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY2026053015304412E90AFC
+2026-05-30 15:30:44.659 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 15:30:44.663 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301530448B32B7E8
+2026-05-30 15:30:44.665 | INFO     | app.channels.wechat:create_payment:135 | Creating WeChat payment for order: PAY202605301530448B32B7E8
+2026-05-30 15:30:44.699 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:30:44.699 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:30:44.699 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:30:44.701 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:30:44.701 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:30:44.701 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:30:44.701 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37755s
+2026-05-30 15:30:44.703 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from testclient
+2026-05-30 15:30:44.703 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 0.92ms
+2026-05-30 15:30:44.707 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:30:44.707 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:30:44.707 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:30:44.710 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_001, order RECON_TEST_001
+2026-05-30 15:30:44.713 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153044B9D248F6
+2026-05-30 15:30:44.716 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153044B9D248F6
+2026-05-30 15:30:44.720 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC2026053015304415AC7BF9, date=2026-05-30, channel=alipay
+2026-05-30 15:30:44.720 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:30:44.723 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 4 local paid orders for alipay on 2026-05-30
+2026-05-30 15:30:44.727 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015304415AC7BF9, type=channel_missing, order_no=PAY20260530153044793D2C72, channel_order_no=ALIPAY1234567890
+2026-05-30 15:30:44.728 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015304415AC7BF9, type=channel_missing, order_no=PAY20260530153044AB67E012, channel_order_no=ALIPAY9999999999
+2026-05-30 15:30:44.729 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015304415AC7BF9, type=channel_missing, order_no=PAY20260530153044108EF230, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:30:44.730 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015304415AC7BF9, type=channel_missing, order_no=PAY20260530153044B9D248F6, channel_order_no=ALIPAY_RECON_20260530153044
+2026-05-30 15:30:44.731 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015304415AC7BF9, type=local_missing, order_no=None, channel_order_no=ALIPAY_BILL_16b3cc6f
+2026-05-30 15:30:44.731 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC2026053015304415AC7BF9, discrepancies=5
+2026-05-30 15:30:44.763 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_002, order RECON_TEST_002
+2026-05-30 15:30:44.768 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301530442A0BF7A1
+2026-05-30 15:30:44.770 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY202605301530442A0BF7A1
+2026-05-30 15:30:44.775 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC20260530153044D3E8543E, date=2026-05-30, channel=alipay
+2026-05-30 15:30:44.775 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:30:44.776 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:30:44.777 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153044D3E8543E, type=channel_missing, order_no=PAY20260530153044793D2C72, channel_order_no=ALIPAY1234567890
+2026-05-30 15:30:44.778 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153044D3E8543E, type=channel_missing, order_no=PAY20260530153044AB67E012, channel_order_no=ALIPAY9999999999
+2026-05-30 15:30:44.779 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153044D3E8543E, type=channel_missing, order_no=PAY20260530153044108EF230, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:30:44.781 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153044D3E8543E, type=channel_missing, order_no=PAY20260530153044B9D248F6, channel_order_no=ALIPAY_RECON_20260530153044
+2026-05-30 15:30:44.782 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153044D3E8543E, type=amount_mismatch, order_no=PAY202605301530442A0BF7A1, channel_order_no=ALIPAY_AMT_20260530153044
+2026-05-30 15:30:44.782 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC20260530153044D3E8543E, discrepancies=5
+2026-05-30 15:30:44.787 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC20260530153044DD30FA60, date=2026-05-30, channel=alipay
+2026-05-30 15:30:44.787 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:30:44.790 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:30:44.792 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153044DD30FA60, type=channel_missing, order_no=PAY20260530153044793D2C72, channel_order_no=ALIPAY1234567890
+2026-05-30 15:30:44.793 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153044DD30FA60, type=channel_missing, order_no=PAY20260530153044AB67E012, channel_order_no=ALIPAY9999999999
+2026-05-30 15:30:44.794 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153044DD30FA60, type=channel_missing, order_no=PAY20260530153044108EF230, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:30:44.794 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153044DD30FA60, type=channel_missing, order_no=PAY20260530153044B9D248F6, channel_order_no=ALIPAY_RECON_20260530153044
+2026-05-30 15:30:44.795 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153044DD30FA60, type=channel_missing, order_no=PAY202605301530442A0BF7A1, channel_order_no=ALIPAY_AMT_20260530153044
+2026-05-30 15:30:44.796 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153044DD30FA60, type=local_missing, order_no=None, channel_order_no=NONEXISTENT_CHANNEL_001
+2026-05-30 15:30:44.796 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC20260530153044DD30FA60, discrepancies=6
+2026-05-30 15:30:44.819 | INFO     | app.services.reconciliation_service:resolve_discrepancy:238 | Discrepancy 18 resolved by admin, status=resolved
+2026-05-30 15:31:33.905 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:31:33.905 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:31:33.905 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:31:33.907 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:31:33.907 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:31:33.908 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:31:33.908 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37706s
+2026-05-30 15:31:33.912 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:31:33.914 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 15:31:33.920 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153133876D33A2
+2026-05-30 15:31:33.923 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153133876D33A2
+2026-05-30 15:31:33.927 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 14.51ms
+2026-05-30 15:31:33.930 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:31:33.930 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:31:33.931 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:31:33.973 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:31:33.974 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:31:33.974 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:31:33.975 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:31:33.976 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:31:33.976 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:31:33.977 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37706s
+2026-05-30 15:31:33.979 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:31:33.980 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.28ms
+2026-05-30 15:31:33.982 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:31:33.982 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:31:33.982 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:31:34.015 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:31:34.015 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:31:34.016 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:31:34.018 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:31:34.018 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:31:34.018 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:31:34.019 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37706s
+2026-05-30 15:31:34.020 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:31:34.021 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.34ms
+2026-05-30 15:31:34.023 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:31:34.024 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:31:34.024 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:31:34.027 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 15:31:34.031 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301531348E8D5F66
+2026-05-30 15:31:34.033 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY202605301531348E8D5F66
+2026-05-30 15:31:34.041 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 15:31:34.046 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153134C2A724F1
+2026-05-30 15:31:34.048 | INFO     | app.channels.wechat:create_payment:135 | Creating WeChat payment for order: PAY20260530153134C2A724F1
+2026-05-30 15:31:34.087 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:31:34.087 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:31:34.087 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:31:34.088 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:31:34.089 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:31:34.089 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:31:34.089 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37706s
+2026-05-30 15:31:34.090 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from testclient
+2026-05-30 15:31:34.091 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 0.77ms
+2026-05-30 15:31:34.094 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:31:34.094 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:31:34.095 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:31:34.097 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_001, order RECON_TEST_001
+2026-05-30 15:31:34.102 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153134727231A6
+2026-05-30 15:31:34.104 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153134727231A6
+2026-05-30 15:31:34.107 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC202605301531341DDDEAEC, date=2026-05-30, channel=alipay
+2026-05-30 15:31:34.108 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:31:34.111 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 4 local paid orders for alipay on 2026-05-30
+2026-05-30 15:31:34.114 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301531341DDDEAEC, type=channel_missing, order_no=PAY20260530153133EA93A8E6, channel_order_no=ALIPAY1234567890
+2026-05-30 15:31:34.115 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301531341DDDEAEC, type=channel_missing, order_no=PAY20260530153133E5C5C1B6, channel_order_no=ALIPAY9999999999
+2026-05-30 15:31:34.116 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301531341DDDEAEC, type=channel_missing, order_no=PAY2026053015313306FECAD7, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:31:34.118 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301531341DDDEAEC, type=channel_missing, order_no=PAY20260530153134727231A6, channel_order_no=ALIPAY_RECON_20260530153134
+2026-05-30 15:31:34.119 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301531341DDDEAEC, type=local_missing, order_no=None, channel_order_no=ALIPAY_BILL_676b84dd
+2026-05-30 15:31:34.120 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC202605301531341DDDEAEC, discrepancies=5
+2026-05-30 15:31:34.148 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_002, order RECON_TEST_002
+2026-05-30 15:31:34.155 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301531343403FFF0
+2026-05-30 15:31:34.158 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY202605301531343403FFF0
+2026-05-30 15:31:34.169 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC20260530153134961B5F39, date=2026-05-30, channel=alipay
+2026-05-30 15:31:34.169 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:31:34.170 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:31:34.172 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153134961B5F39, type=channel_missing, order_no=PAY20260530153133EA93A8E6, channel_order_no=ALIPAY1234567890
+2026-05-30 15:31:34.174 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153134961B5F39, type=channel_missing, order_no=PAY20260530153133E5C5C1B6, channel_order_no=ALIPAY9999999999
+2026-05-30 15:31:34.177 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153134961B5F39, type=channel_missing, order_no=PAY2026053015313306FECAD7, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:31:34.178 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153134961B5F39, type=channel_missing, order_no=PAY20260530153134727231A6, channel_order_no=ALIPAY_RECON_20260530153134
+2026-05-30 15:31:34.179 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153134961B5F39, type=amount_mismatch, order_no=PAY202605301531343403FFF0, channel_order_no=ALIPAY_AMT_20260530153134
+2026-05-30 15:31:34.179 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC20260530153134961B5F39, discrepancies=5
+2026-05-30 15:31:34.186 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC20260530153134563C07E2, date=2026-05-30, channel=alipay
+2026-05-30 15:31:34.186 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:31:34.188 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:31:34.189 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153134563C07E2, type=channel_missing, order_no=PAY20260530153133EA93A8E6, channel_order_no=ALIPAY1234567890
+2026-05-30 15:31:34.190 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153134563C07E2, type=channel_missing, order_no=PAY20260530153133E5C5C1B6, channel_order_no=ALIPAY9999999999
+2026-05-30 15:31:34.192 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153134563C07E2, type=channel_missing, order_no=PAY2026053015313306FECAD7, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:31:34.194 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153134563C07E2, type=channel_missing, order_no=PAY20260530153134727231A6, channel_order_no=ALIPAY_RECON_20260530153134
+2026-05-30 15:31:34.196 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153134563C07E2, type=channel_missing, order_no=PAY202605301531343403FFF0, channel_order_no=ALIPAY_AMT_20260530153134
+2026-05-30 15:31:34.198 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153134563C07E2, type=local_missing, order_no=None, channel_order_no=NONEXISTENT_CHANNEL_001
+2026-05-30 15:31:34.198 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC20260530153134563C07E2, discrepancies=6
+2026-05-30 15:31:34.218 | INFO     | app.services.reconciliation_service:resolve_discrepancy:238 | Discrepancy 18 resolved by admin, status=resolved
+2026-05-30 15:32:09.993 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:32:09.994 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:32:09.994 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:32:09.998 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:32:09.998 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:32:10.000 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:32:10.000 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37670s
+2026-05-30 15:32:10.003 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:32:10.006 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 15:32:10.015 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153210C164EC4F
+2026-05-30 15:32:10.018 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153210C164EC4F
+2026-05-30 15:32:10.023 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 19.61ms
+2026-05-30 15:32:10.027 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:32:10.027 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:32:10.029 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:32:10.083 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:32:10.084 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:32:10.084 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:32:10.087 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:32:10.087 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:32:10.087 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:32:10.088 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37670s
+2026-05-30 15:32:10.089 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:32:10.091 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.92ms
+2026-05-30 15:32:10.093 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:32:10.094 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:32:10.095 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:32:10.131 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:32:10.131 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:32:10.131 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:32:10.133 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:32:10.133 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:32:10.133 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:32:10.133 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37670s
+2026-05-30 15:32:10.135 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:32:10.137 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.99ms
+2026-05-30 15:32:10.140 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:32:10.140 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:32:10.140 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:32:10.143 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 15:32:10.148 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153210FB64FA78
+2026-05-30 15:32:10.156 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153210FB64FA78
+2026-05-30 15:32:10.203 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 15:32:10.212 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153210AD047876
+2026-05-30 15:32:10.219 | INFO     | app.channels.wechat:create_payment:135 | Creating WeChat payment for order: PAY20260530153210AD047876
+2026-05-30 15:32:10.264 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:32:10.264 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:32:10.264 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:32:10.266 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:32:10.266 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:32:10.266 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:32:10.267 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37670s
+2026-05-30 15:32:10.268 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from testclient
+2026-05-30 15:32:10.269 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 0.81ms
+2026-05-30 15:32:10.272 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:32:10.272 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:32:10.273 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:32:10.276 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_001, order RECON_TEST_001
+2026-05-30 15:32:10.281 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153210BBF22EC7
+2026-05-30 15:32:10.284 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153210BBF22EC7
+2026-05-30 15:32:10.291 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC202605301532108DEE423C, date=2026-05-30, channel=alipay
+2026-05-30 15:32:10.291 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:32:10.295 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 4 local paid orders for alipay on 2026-05-30
+2026-05-30 15:32:10.297 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301532108DEE423C, type=channel_missing, order_no=PAY2026053015320920B5574B, channel_order_no=ALIPAY1234567890
+2026-05-30 15:32:10.299 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301532108DEE423C, type=channel_missing, order_no=PAY20260530153209D06DD63C, channel_order_no=ALIPAY9999999999
+2026-05-30 15:32:10.300 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301532108DEE423C, type=channel_missing, order_no=PAY202605301532092632AF84, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:32:10.301 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301532108DEE423C, type=channel_missing, order_no=PAY20260530153210BBF22EC7, channel_order_no=ALIPAY_RECON_20260530153210
+2026-05-30 15:32:10.303 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301532108DEE423C, type=local_missing, order_no=None, channel_order_no=ALIPAY_BILL_b62e0b90
+2026-05-30 15:32:10.303 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC202605301532108DEE423C, discrepancies=5
+2026-05-30 15:32:10.337 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_002, order RECON_TEST_002
+2026-05-30 15:32:10.342 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY2026053015321093A97C90
+2026-05-30 15:32:10.344 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY2026053015321093A97C90
+2026-05-30 15:32:10.350 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC20260530153210D964D8FB, date=2026-05-30, channel=alipay
+2026-05-30 15:32:10.350 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:32:10.351 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:32:10.352 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153210D964D8FB, type=channel_missing, order_no=PAY2026053015320920B5574B, channel_order_no=ALIPAY1234567890
+2026-05-30 15:32:10.355 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153210D964D8FB, type=channel_missing, order_no=PAY20260530153209D06DD63C, channel_order_no=ALIPAY9999999999
+2026-05-30 15:32:10.356 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153210D964D8FB, type=channel_missing, order_no=PAY202605301532092632AF84, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:32:10.357 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153210D964D8FB, type=channel_missing, order_no=PAY20260530153210BBF22EC7, channel_order_no=ALIPAY_RECON_20260530153210
+2026-05-30 15:32:10.358 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153210D964D8FB, type=amount_mismatch, order_no=PAY2026053015321093A97C90, channel_order_no=ALIPAY_AMT_20260530153210
+2026-05-30 15:32:10.358 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC20260530153210D964D8FB, discrepancies=5
+2026-05-30 15:32:10.365 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC2026053015321044BFFD81, date=2026-05-30, channel=alipay
+2026-05-30 15:32:10.365 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:32:10.367 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:32:10.368 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015321044BFFD81, type=channel_missing, order_no=PAY2026053015320920B5574B, channel_order_no=ALIPAY1234567890
+2026-05-30 15:32:10.371 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015321044BFFD81, type=channel_missing, order_no=PAY20260530153209D06DD63C, channel_order_no=ALIPAY9999999999
+2026-05-30 15:32:10.373 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015321044BFFD81, type=channel_missing, order_no=PAY202605301532092632AF84, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:32:10.375 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015321044BFFD81, type=channel_missing, order_no=PAY20260530153210BBF22EC7, channel_order_no=ALIPAY_RECON_20260530153210
+2026-05-30 15:32:10.376 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015321044BFFD81, type=channel_missing, order_no=PAY2026053015321093A97C90, channel_order_no=ALIPAY_AMT_20260530153210
+2026-05-30 15:32:10.377 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015321044BFFD81, type=local_missing, order_no=None, channel_order_no=NONEXISTENT_CHANNEL_001
+2026-05-30 15:32:10.377 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC2026053015321044BFFD81, discrepancies=6
+2026-05-30 15:32:10.399 | INFO     | app.services.reconciliation_service:resolve_discrepancy:238 | Discrepancy 18 resolved by admin, status=resolved
+2026-05-30 15:34:55.296 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:34:55.297 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:34:55.297 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:34:55.299 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:34:55.299 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:34:55.301 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:34:55.302 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37505s
+2026-05-30 15:34:55.306 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:34:55.307 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 15:34:55.311 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY2026053015345509057B4D
+2026-05-30 15:34:55.316 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY2026053015345509057B4D
+2026-05-30 15:34:55.320 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 13.91ms
+2026-05-30 15:34:55.324 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:34:55.325 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:34:55.325 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:34:55.367 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:34:55.367 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:34:55.367 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:34:55.369 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:34:55.369 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:34:55.369 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:34:55.370 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37505s
+2026-05-30 15:34:55.373 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:34:55.376 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 2.33ms
+2026-05-30 15:34:55.378 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:34:55.379 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:34:55.380 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:34:55.418 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:34:55.418 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:34:55.418 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:34:55.419 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:34:55.420 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:34:55.420 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:34:55.420 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37505s
+2026-05-30 15:34:55.422 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:34:55.424 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.33ms
+2026-05-30 15:34:55.426 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:34:55.426 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:34:55.426 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:34:55.428 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 15:34:55.443 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153455EB4010D8
+2026-05-30 15:34:55.446 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153455EB4010D8
+2026-05-30 15:34:55.452 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 15:34:55.457 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301534558AE13357
+2026-05-30 15:34:55.459 | INFO     | app.channels.wechat:create_payment:135 | Creating WeChat payment for order: PAY202605301534558AE13357
+2026-05-30 15:34:55.501 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:34:55.501 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:34:55.501 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:34:55.503 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:34:55.504 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:34:55.504 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:34:55.504 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37504s
+2026-05-30 15:34:55.506 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from testclient
+2026-05-30 15:34:55.507 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 0.93ms
+2026-05-30 15:34:55.509 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:34:55.509 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:34:55.510 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:34:55.519 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_001, order RECON_TEST_001
+2026-05-30 15:34:55.524 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153455359A137F
+2026-05-30 15:34:55.526 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153455359A137F
+2026-05-30 15:34:55.528 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC20260530153455868F4FC7, date=2026-05-30, channel=alipay
+2026-05-30 15:34:55.529 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 0 bill records from alipay
+2026-05-30 15:34:55.533 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 4 local paid orders for alipay on 2026-05-30
+2026-05-30 15:34:55.536 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153455868F4FC7, type=channel_missing, order_no=PAY20260530153454279326E6, channel_order_no=ALIPAY1234567890
+2026-05-30 15:34:55.538 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153455868F4FC7, type=channel_missing, order_no=PAY20260530153455D4ED27E3, channel_order_no=ALIPAY9999999999
+2026-05-30 15:34:55.540 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153455868F4FC7, type=channel_missing, order_no=PAY2026053015345500669DA5, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:34:55.541 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153455868F4FC7, type=channel_missing, order_no=PAY20260530153455359A137F, channel_order_no=ALIPAY_RECON_20260530153455
+2026-05-30 15:34:55.541 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC20260530153455868F4FC7, discrepancies=4
+2026-05-30 15:34:55.578 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_002, order RECON_TEST_002
+2026-05-30 15:34:55.584 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153455B0C2738D
+2026-05-30 15:34:55.588 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153455B0C2738D
+2026-05-30 15:34:55.592 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC202605301534550A1310C1, date=2026-05-30, channel=alipay
+2026-05-30 15:34:55.593 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:34:55.595 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:34:55.598 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301534550A1310C1, type=channel_missing, order_no=PAY20260530153454279326E6, channel_order_no=ALIPAY1234567890
+2026-05-30 15:34:55.599 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301534550A1310C1, type=channel_missing, order_no=PAY20260530153455D4ED27E3, channel_order_no=ALIPAY9999999999
+2026-05-30 15:34:55.600 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301534550A1310C1, type=channel_missing, order_no=PAY2026053015345500669DA5, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:34:55.601 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301534550A1310C1, type=channel_missing, order_no=PAY20260530153455359A137F, channel_order_no=ALIPAY_RECON_20260530153455
+2026-05-30 15:34:55.602 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301534550A1310C1, type=amount_mismatch, order_no=PAY20260530153455B0C2738D, channel_order_no=ALIPAY_AMT_20260530153455
+2026-05-30 15:34:55.602 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC202605301534550A1310C1, discrepancies=5
+2026-05-30 15:34:55.610 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC2026053015345575E69C22, date=2026-05-30, channel=alipay
+2026-05-30 15:34:55.610 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:34:55.614 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:34:55.617 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015345575E69C22, type=channel_missing, order_no=PAY20260530153454279326E6, channel_order_no=ALIPAY1234567890
+2026-05-30 15:34:55.620 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015345575E69C22, type=channel_missing, order_no=PAY20260530153455D4ED27E3, channel_order_no=ALIPAY9999999999
+2026-05-30 15:34:55.622 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015345575E69C22, type=channel_missing, order_no=PAY2026053015345500669DA5, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:34:55.625 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015345575E69C22, type=channel_missing, order_no=PAY20260530153455359A137F, channel_order_no=ALIPAY_RECON_20260530153455
+2026-05-30 15:34:55.628 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015345575E69C22, type=channel_missing, order_no=PAY20260530153455B0C2738D, channel_order_no=ALIPAY_AMT_20260530153455
+2026-05-30 15:34:55.630 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC2026053015345575E69C22, type=local_missing, order_no=None, channel_order_no=NONEXISTENT_CHANNEL_001
+2026-05-30 15:34:55.631 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC2026053015345575E69C22, discrepancies=6
+2026-05-30 15:34:55.650 | INFO     | app.services.reconciliation_service:resolve_discrepancy:238 | Discrepancy 17 resolved by admin, status=resolved
+2026-05-30 15:38:35.645 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:38:35.646 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:38:35.646 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:38:35.649 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:38:35.649 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:38:35.650 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:38:35.651 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37284s
+2026-05-30 15:38:35.653 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:38:35.654 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 15:38:35.661 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153835FE63AAFC
+2026-05-30 15:38:35.664 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153835FE63AAFC
+2026-05-30 15:38:35.667 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 14.00ms
+2026-05-30 15:38:35.670 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:38:35.671 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:38:35.671 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:38:35.710 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:38:35.710 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:38:35.711 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:38:35.712 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:38:35.712 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:38:35.713 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:38:35.713 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37284s
+2026-05-30 15:38:35.714 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:38:35.716 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.84ms
+2026-05-30 15:38:35.721 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:38:35.722 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:38:35.722 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:38:35.756 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:38:35.756 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:38:35.756 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:38:35.757 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:38:35.758 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:38:35.758 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:38:35.758 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37284s
+2026-05-30 15:38:35.760 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:38:35.761 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.53ms
+2026-05-30 15:38:35.763 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:38:35.763 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:38:35.764 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:38:35.766 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 15:38:35.771 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301538354EF75F1F
+2026-05-30 15:38:35.774 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY202605301538354EF75F1F
+2026-05-30 15:38:35.781 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 15:38:35.785 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301538355ABC0095
+2026-05-30 15:38:35.787 | INFO     | app.channels.wechat:create_payment:135 | Creating WeChat payment for order: PAY202605301538355ABC0095
+2026-05-30 15:38:35.822 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:38:35.822 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:38:35.823 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:38:35.824 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:38:35.824 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:38:35.824 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:38:35.824 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37284s
+2026-05-30 15:38:35.826 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from testclient
+2026-05-30 15:38:35.827 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 1.36ms
+2026-05-30 15:38:35.829 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:38:35.829 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:38:35.830 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:38:35.832 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_001, order RECON_TEST_001
+2026-05-30 15:38:35.838 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153835B375F691
+2026-05-30 15:38:35.840 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153835B375F691
+2026-05-30 15:38:35.845 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC202605301538357EFAC088, date=2026-05-30, channel=alipay
+2026-05-30 15:38:35.845 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 0 bill records from alipay
+2026-05-30 15:38:35.848 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 4 local paid orders for alipay on 2026-05-30
+2026-05-30 15:38:35.852 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301538357EFAC088, type=channel_missing, order_no=PAY202605301538356952C17B, channel_order_no=ALIPAY1234567890
+2026-05-30 15:38:35.853 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301538357EFAC088, type=channel_missing, order_no=PAY202605301538352F97EF34, channel_order_no=ALIPAY9999999999
+2026-05-30 15:38:35.855 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301538357EFAC088, type=channel_missing, order_no=PAY20260530153835530F3B31, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:38:35.856 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301538357EFAC088, type=channel_missing, order_no=PAY20260530153835B375F691, channel_order_no=ALIPAY_RECON_20260530153835
+2026-05-30 15:38:35.856 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC202605301538357EFAC088, discrepancies=4
+2026-05-30 15:38:35.885 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_002, order RECON_TEST_002
+2026-05-30 15:38:35.890 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY2026053015383567947A65
+2026-05-30 15:38:35.892 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY2026053015383567947A65
+2026-05-30 15:38:35.896 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC20260530153835D78AE2C2, date=2026-05-30, channel=alipay
+2026-05-30 15:38:35.897 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:38:35.899 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:38:35.900 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153835D78AE2C2, type=channel_missing, order_no=PAY202605301538356952C17B, channel_order_no=ALIPAY1234567890
+2026-05-30 15:38:35.902 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153835D78AE2C2, type=channel_missing, order_no=PAY202605301538352F97EF34, channel_order_no=ALIPAY9999999999
+2026-05-30 15:38:35.902 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153835D78AE2C2, type=channel_missing, order_no=PAY20260530153835530F3B31, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:38:35.903 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153835D78AE2C2, type=channel_missing, order_no=PAY20260530153835B375F691, channel_order_no=ALIPAY_RECON_20260530153835
+2026-05-30 15:38:35.904 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153835D78AE2C2, type=amount_mismatch, order_no=PAY2026053015383567947A65, channel_order_no=ALIPAY_AMT_20260530153835
+2026-05-30 15:38:35.904 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC20260530153835D78AE2C2, discrepancies=5
+2026-05-30 15:38:35.909 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC20260530153835DB35406F, date=2026-05-30, channel=alipay
+2026-05-30 15:38:35.909 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:38:35.911 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:38:35.913 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153835DB35406F, type=channel_missing, order_no=PAY202605301538356952C17B, channel_order_no=ALIPAY1234567890
+2026-05-30 15:38:35.914 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153835DB35406F, type=channel_missing, order_no=PAY202605301538352F97EF34, channel_order_no=ALIPAY9999999999
+2026-05-30 15:38:35.915 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153835DB35406F, type=channel_missing, order_no=PAY20260530153835530F3B31, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:38:35.916 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153835DB35406F, type=channel_missing, order_no=PAY20260530153835B375F691, channel_order_no=ALIPAY_RECON_20260530153835
+2026-05-30 15:38:35.917 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153835DB35406F, type=channel_missing, order_no=PAY2026053015383567947A65, channel_order_no=ALIPAY_AMT_20260530153835
+2026-05-30 15:38:35.919 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153835DB35406F, type=local_missing, order_no=None, channel_order_no=NONEXISTENT_CHANNEL_001
+2026-05-30 15:38:35.919 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC20260530153835DB35406F, discrepancies=6
+2026-05-30 15:38:35.943 | INFO     | app.services.reconciliation_service:resolve_discrepancy:238 | Discrepancy 17 resolved by admin, status=resolved
+2026-05-30 15:39:15.455 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:39:15.455 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:39:15.455 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:39:15.457 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:39:15.457 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:39:15.459 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:39:15.459 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37245s
+2026-05-30 15:39:15.463 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:39:15.464 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 15:39:15.468 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY202605301539158C618F95
+2026-05-30 15:39:15.471 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY202605301539158C618F95
+2026-05-30 15:39:15.474 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 11.36ms
+2026-05-30 15:39:15.478 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:39:15.479 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:39:15.480 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:39:15.517 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:39:15.517 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:39:15.517 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:39:15.519 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:39:15.520 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:39:15.520 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:39:15.520 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37244s
+2026-05-30 15:39:15.521 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:39:15.523 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.19ms
+2026-05-30 15:39:15.525 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:39:15.525 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:39:15.525 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:39:15.555 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:39:15.556 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:39:15.556 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:39:15.557 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:39:15.557 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:39:15.557 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:39:15.557 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37244s
+2026-05-30 15:39:15.559 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:39:15.561 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.74ms
+2026-05-30 15:39:15.563 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:39:15.563 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:39:15.564 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:39:15.566 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 15:39:15.570 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153915E60CAE8D
+2026-05-30 15:39:15.572 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153915E60CAE8D
+2026-05-30 15:39:15.579 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 15:39:15.583 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153915AFFFBBA7
+2026-05-30 15:39:15.585 | INFO     | app.channels.wechat:create_payment:135 | Creating WeChat payment for order: PAY20260530153915AFFFBBA7
+2026-05-30 15:39:15.618 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:39:15.618 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:39:15.618 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:39:15.620 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:39:15.620 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:39:15.620 | INFO     | app.scheduler:start:25 | Reconciliation scheduler started
+2026-05-30 15:39:15.620 | INFO     | app.scheduler:_run_loop:45 | Next reconciliation at 2026-05-31 02:00:00, waiting 37244s
+2026-05-30 15:39:15.622 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from testclient
+2026-05-30 15:39:15.622 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 0.87ms
+2026-05-30 15:39:15.625 | INFO     | app.scheduler:stop:35 | Reconciliation scheduler stopped
+2026-05-30 15:39:15.625 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:39:15.625 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:39:15.628 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_001, order RECON_TEST_001
+2026-05-30 15:39:15.632 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153915A1E002B8
+2026-05-30 15:39:15.634 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153915A1E002B8
+2026-05-30 15:39:15.637 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC20260530153915C2B96098, date=2026-05-30, channel=alipay
+2026-05-30 15:39:15.638 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 0 bill records from alipay
+2026-05-30 15:39:15.640 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 4 local paid orders for alipay on 2026-05-30
+2026-05-30 15:39:15.642 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153915C2B96098, type=channel_missing, order_no=PAY20260530153915B2C24AA4, channel_order_no=ALIPAY1234567890
+2026-05-30 15:39:15.643 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153915C2B96098, type=channel_missing, order_no=PAY202605301539157D7B8B53, channel_order_no=ALIPAY9999999999
+2026-05-30 15:39:15.645 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153915C2B96098, type=channel_missing, order_no=PAY20260530153915CED48909, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:39:15.646 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530153915C2B96098, type=channel_missing, order_no=PAY20260530153915A1E002B8, channel_order_no=ALIPAY_RECON_20260530153915
+2026-05-30 15:39:15.646 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC20260530153915C2B96098, discrepancies=4
+2026-05-30 15:39:15.650 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_002, order RECON_TEST_002
+2026-05-30 15:39:15.655 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530153915FAE5FACA
+2026-05-30 15:39:15.657 | INFO     | app.channels.alipay:create_payment:132 | Creating Alipay payment for order: PAY20260530153915FAE5FACA
+2026-05-30 15:39:15.660 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC202605301539156BBC6367, date=2026-05-30, channel=alipay
+2026-05-30 15:39:15.660 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:39:15.662 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:39:15.664 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301539156BBC6367, type=channel_missing, order_no=PAY20260530153915B2C24AA4, channel_order_no=ALIPAY1234567890
+2026-05-30 15:39:15.665 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301539156BBC6367, type=channel_missing, order_no=PAY202605301539157D7B8B53, channel_order_no=ALIPAY9999999999
+2026-05-30 15:39:15.666 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301539156BBC6367, type=channel_missing, order_no=PAY20260530153915CED48909, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:39:15.667 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301539156BBC6367, type=channel_missing, order_no=PAY20260530153915A1E002B8, channel_order_no=ALIPAY_RECON_20260530153915
+2026-05-30 15:39:15.667 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301539156BBC6367, type=amount_mismatch, order_no=PAY20260530153915FAE5FACA, channel_order_no=ALIPAY_AMT_20260530153915
+2026-05-30 15:39:15.667 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC202605301539156BBC6367, discrepancies=5
+2026-05-30 15:39:15.673 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC202605301539154BD32CCB, date=2026-05-30, channel=alipay
+2026-05-30 15:39:15.673 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:39:15.675 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:39:15.676 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301539154BD32CCB, type=channel_missing, order_no=PAY20260530153915B2C24AA4, channel_order_no=ALIPAY1234567890
+2026-05-30 15:39:15.677 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301539154BD32CCB, type=channel_missing, order_no=PAY202605301539157D7B8B53, channel_order_no=ALIPAY9999999999
+2026-05-30 15:39:15.679 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301539154BD32CCB, type=channel_missing, order_no=PAY20260530153915CED48909, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:39:15.680 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301539154BD32CCB, type=channel_missing, order_no=PAY20260530153915A1E002B8, channel_order_no=ALIPAY_RECON_20260530153915
+2026-05-30 15:39:15.680 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301539154BD32CCB, type=channel_missing, order_no=PAY20260530153915FAE5FACA, channel_order_no=ALIPAY_AMT_20260530153915
+2026-05-30 15:39:15.681 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301539154BD32CCB, type=local_missing, order_no=None, channel_order_no=NONEXISTENT_CHANNEL_001
+2026-05-30 15:39:15.681 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC202605301539154BD32CCB, discrepancies=6
+2026-05-30 15:39:15.700 | INFO     | app.services.reconciliation_service:resolve_discrepancy:238 | Discrepancy 17 resolved by admin, status=resolved
+2026-05-30 15:41:57.069 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:41:57.070 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:41:57.070 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:41:57.072 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:41:57.072 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:41:57.074 | INFO     | app.scheduler:start:26 | Reconciliation scheduler started
+2026-05-30 15:41:57.074 | INFO     | app.scheduler:_run_loop:44 | Next reconciliation at 2026-05-31 02:00:00, waiting 37083s
+2026-05-30 15:41:57.078 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:41:57.080 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT001, order API_TEST_001
+2026-05-30 15:41:57.087 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY2026053015415783AB1B71
+2026-05-30 15:41:57.089 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY2026053015415783AB1B71
+2026-05-30 15:41:57.091 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 13.23ms
+2026-05-30 15:41:57.098 | INFO     | app.scheduler:stop:34 | Reconciliation scheduler stopped
+2026-05-30 15:41:57.098 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:41:57.099 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:41:57.148 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:41:57.148 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:41:57.148 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:41:57.150 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:41:57.150 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:41:57.150 | INFO     | app.scheduler:start:26 | Reconciliation scheduler started
+2026-05-30 15:41:57.150 | INFO     | app.scheduler:_run_loop:44 | Next reconciliation at 2026-05-31 02:00:00, waiting 37083s
+2026-05-30 15:41:57.154 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:41:57.157 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 3.37ms
+2026-05-30 15:41:57.162 | INFO     | app.scheduler:stop:34 | Reconciliation scheduler stopped
+2026-05-30 15:41:57.162 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:41:57.162 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:41:57.219 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:41:57.219 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:41:57.219 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:41:57.222 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:41:57.222 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:41:57.222 | INFO     | app.scheduler:start:26 | Reconciliation scheduler started
+2026-05-30 15:41:57.222 | INFO     | app.scheduler:_run_loop:44 | Next reconciliation at 2026-05-31 02:00:00, waiting 37083s
+2026-05-30 15:41:57.224 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: POST /api/v1/pay/create from testclient
+2026-05-30 15:41:57.225 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 422 in 1.29ms
+2026-05-30 15:41:57.230 | INFO     | app.scheduler:stop:34 | Reconciliation scheduler stopped
+2026-05-30 15:41:57.230 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:41:57.231 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:41:57.237 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT002, order TEST_ORDER_003
+2026-05-30 15:41:57.240 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY2026053015415796BC0C6D
+2026-05-30 15:41:57.245 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY2026053015415796BC0C6D
+2026-05-30 15:41:57.255 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT003, order TEST_ORDER_004
+2026-05-30 15:41:57.265 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530154157267B9AF1
+2026-05-30 15:41:57.271 | INFO     | app.channels.wechat:create_payment:135 | Creating WeChat payment for order: PAY20260530154157267B9AF1
+2026-05-30 15:41:57.315 | INFO     | app.main:lifespan:56 | Starting Payment Gateway in development environment
+2026-05-30 15:41:57.315 | INFO     | app.main:lifespan:57 | API version: 1.0.0
+2026-05-30 15:41:57.315 | INFO     | app.main:lifespan:60 | Development/Testing mode: Creating database tables
+2026-05-30 15:41:57.318 | INFO     | app.database:create_tables:122 | Database tables created
+2026-05-30 15:41:57.318 | INFO     | app.main:lifespan:63 | Payment Gateway started successfully
+2026-05-30 15:41:57.319 | INFO     | app.scheduler:start:26 | Reconciliation scheduler started
+2026-05-30 15:41:57.319 | INFO     | app.scheduler:_run_loop:44 | Next reconciliation at 2026-05-31 02:00:00, waiting 37083s
+2026-05-30 15:41:57.321 | INFO     | app.middleware:dispatch:38 | [unknown] Request started: GET /health from testclient
+2026-05-30 15:41:57.323 | INFO     | app.middleware:dispatch:48 | [unknown] Request completed: 200 in 1.86ms
+2026-05-30 15:41:57.328 | INFO     | app.scheduler:stop:34 | Reconciliation scheduler stopped
+2026-05-30 15:41:57.328 | INFO     | app.main:lifespan:75 | Shutting down Payment Gateway...
+2026-05-30 15:41:57.328 | INFO     | app.main:lifespan:87 | Payment Gateway shutdown complete
+2026-05-30 15:41:57.331 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_001, order RECON_TEST_001
+2026-05-30 15:41:57.337 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530154157F523FEE4
+2026-05-30 15:41:57.338 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY20260530154157F523FEE4
+2026-05-30 15:41:57.342 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC202605301541573F4A4F3C, date=2026-05-30, channel=alipay
+2026-05-30 15:41:57.342 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 0 bill records from alipay
+2026-05-30 15:41:57.346 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 4 local paid orders for alipay on 2026-05-30
+2026-05-30 15:41:57.349 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301541573F4A4F3C, type=channel_missing, order_no=PAY20260530154156E41A4304, channel_order_no=ALIPAY1234567890
+2026-05-30 15:41:57.351 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301541573F4A4F3C, type=channel_missing, order_no=PAY202605301541562B3E3249, channel_order_no=ALIPAY9999999999
+2026-05-30 15:41:57.353 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301541573F4A4F3C, type=channel_missing, order_no=PAY20260530154156BE512131, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:41:57.354 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC202605301541573F4A4F3C, type=channel_missing, order_no=PAY20260530154157F523FEE4, channel_order_no=ALIPAY_RECON_20260530154157
+2026-05-30 15:41:57.355 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC202605301541573F4A4F3C, discrepancies=4
+2026-05-30 15:41:57.362 | INFO     | app.services.payment_service:create_payment:28 | Creating payment for merchant MERCHANT_RECON_002, order RECON_TEST_002
+2026-05-30 15:41:57.370 | INFO     | app.services.payment_service:_create_pending_order:133 | Pending order created: PAY20260530154157443A08D1
+2026-05-30 15:41:57.372 | INFO     | app.channels.alipay:create_payment:129 | Creating Alipay payment for order: PAY20260530154157443A08D1
+2026-05-30 15:41:57.376 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC20260530154157813097F4, date=2026-05-30, channel=alipay
+2026-05-30 15:41:57.377 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:41:57.379 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:41:57.382 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530154157813097F4, type=channel_missing, order_no=PAY20260530154156E41A4304, channel_order_no=ALIPAY1234567890
+2026-05-30 15:41:57.384 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530154157813097F4, type=channel_missing, order_no=PAY202605301541562B3E3249, channel_order_no=ALIPAY9999999999
+2026-05-30 15:41:57.386 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530154157813097F4, type=channel_missing, order_no=PAY20260530154156BE512131, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:41:57.389 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530154157813097F4, type=channel_missing, order_no=PAY20260530154157F523FEE4, channel_order_no=ALIPAY_RECON_20260530154157
+2026-05-30 15:41:57.395 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530154157813097F4, type=amount_mismatch, order_no=PAY20260530154157443A08D1, channel_order_no=ALIPAY_AMT_20260530154157
+2026-05-30 15:41:57.395 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC20260530154157813097F4, discrepancies=5
+2026-05-30 15:41:57.402 | INFO     | app.services.reconciliation_service:reconcile:29 | Starting reconciliation: batch=REC20260530154157C03BE04F, date=2026-05-30, channel=alipay
+2026-05-30 15:41:57.403 | INFO     | app.services.reconciliation_service:reconcile:34 | Downloaded 1 bill records from alipay
+2026-05-30 15:41:57.405 | INFO     | app.services.reconciliation_service:reconcile:37 | Found 5 local paid orders for alipay on 2026-05-30
+2026-05-30 15:41:57.409 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530154157C03BE04F, type=channel_missing, order_no=PAY20260530154156E41A4304, channel_order_no=ALIPAY1234567890
+2026-05-30 15:41:57.412 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530154157C03BE04F, type=channel_missing, order_no=PAY202605301541562B3E3249, channel_order_no=ALIPAY9999999999
+2026-05-30 15:41:57.413 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530154157C03BE04F, type=channel_missing, order_no=PAY20260530154156BE512131, channel_order_no=ALIPAY_TRANSACTION_001
+2026-05-30 15:41:57.415 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530154157C03BE04F, type=channel_missing, order_no=PAY20260530154157F523FEE4, channel_order_no=ALIPAY_RECON_20260530154157
+2026-05-30 15:41:57.416 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530154157C03BE04F, type=channel_missing, order_no=PAY20260530154157443A08D1, channel_order_no=ALIPAY_AMT_20260530154157
+2026-05-30 15:41:57.417 | INFO     | app.services.reconciliation_service:_create_discrepancy:169 | Discrepancy created: batch=REC20260530154157C03BE04F, type=local_missing, order_no=None, channel_order_no=NONEXISTENT_CHANNEL_001
+2026-05-30 15:41:57.418 | INFO     | app.services.reconciliation_service:reconcile:105 | Reconciliation completed: batch=REC20260530154157C03BE04F, discrepancies=6
+2026-05-30 15:41:57.448 | INFO     | app.services.reconciliation_service:resolve_discrepancy:240 | Discrepancy 17 resolved by admin, status=resolved

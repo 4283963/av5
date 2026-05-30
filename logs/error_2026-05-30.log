@@ -1,0 +1,44 @@
+2026-05-30 10:44:31.240 | ERROR    | app.services.payment_service:create_payment:86 | Create payment failed for order PAY20260530104431280D8871: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780109071', 'https://qr.alipay.com/bax01780109071', 'https://qr.alipay.com/bax01780109071', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-30 10:44:31.243 | ERROR    | app.middleware:dispatch:56 | [unknown] Request failed with error: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780109071', 'https://qr.alipay.com/bax01780109071', 'https://qr.alipay.com/bax01780109071', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a) in 19.28ms
+2026-05-30 10:44:31.247 | ERROR    | app.middleware:dispatch:86 | [REQ17801090712250D7AA96A7A90] Unexpected exception: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780109071', 'https://qr.alipay.com/bax01780109071', 'https://qr.alipay.com/bax01780109071', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a)
+2026-05-30 10:44:31.959 | ERROR    | app.services.payment_service:create_payment:86 | Create payment failed for order PAY20260530104431E95C51DB: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780109071', 'https://qr.alipay.com/bax01780109071', 'https://qr.alipay.com/bax01780109071', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-30 11:11:05.750 | ERROR    | app.services.payment_service:create_payment:86 | Create payment failed for order PAY20260530111105E4277EA3: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780110665', 'https://qr.alipay.com/bax01780110665', 'https://qr.alipay.com/bax01780110665', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-30 11:11:05.753 | ERROR    | app.middleware:dispatch:56 | [unknown] Request failed with error: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780110665', 'https://qr.alipay.com/bax01780110665', 'https://qr.alipay.com/bax01780110665', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a) in 126.53ms
+2026-05-30 11:11:05.756 | ERROR    | app.middleware:dispatch:86 | [REQ1780110665632643C710FAFC9] Unexpected exception: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY1780110665', 'https://qr.alipay.com/bax01780110665', 'https://qr.alipay.com/bax01780110665', 9)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a)
+2026-05-30 11:13:21.209 | ERROR    | app.services.payment_service:create_payment:86 | Create payment failed for order PAY2026053011132131A00C32: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 8)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-30 11:13:21.210 | ERROR    | app.middleware:dispatch:56 | [unknown] Request failed with error: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 8)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a) in 13.67ms
+2026-05-30 11:13:21.210 | ERROR    | app.middleware:dispatch:86 | [REQ178011080119631E741D97112] Unexpected exception: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 8)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a)
+2026-05-30 11:13:21.413 | ERROR    | app.services.payment_service:create_payment:86 | Create payment failed for order PAY20260530111321110FAB2C: (sqlite3.IntegrityError) UNIQUE constraint failed: orders.channel_order_no
+[SQL: UPDATE orders SET channel_order_no=?, qr_code=?, qr_code_content=?, updated_at=CURRENT_TIMESTAMP WHERE orders.id = ?]
+[parameters: ('ALIPAY178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 'https://qr.alipay.com/bax0178011080180110801', 8)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
